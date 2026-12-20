@@ -1,0 +1,251 @@
+{
+  "brand": {
+    "name": "Rooftop",
+    "tagline": "Homes across Austin"
+  },
+  "nav": {
+    "home": "Home",
+    "properties": "Properties",
+    "about": "About",
+    "contact": "Contact",
+    "favorites": "Saved",
+    "menu": "Menu",
+    "close": "Close"
+  },
+  "common": {
+    "viewAll": "View all",
+    "viewDetails": "View details",
+    "loading": "Loading",
+    "retry": "Try again",
+    "save": "Save",
+    "saved": "Saved",
+    "sqm": "m²",
+    "rooms": "rooms",
+    "baths": "baths",
+    "year": "Built",
+    "errorTitle": "We couldn't load the listings",
+    "errorBody": "The request failed. Check the connection and try again.",
+    "reset": "Reset",
+    "close": "Close",
+    "back": "Back",
+    "sortBy": "Sort by",
+    "filters": "Filters",
+    "any": "Any",
+    "call": "Call",
+    "email": "Email",
+    "featured": "Featured",
+    "results_one": "{{total}} property",
+    "results_other": "{{total}} properties"
+  },
+  "types": {
+    "apartment": "Apartment",
+    "house": "House",
+    "villa": "Villa",
+    "studio": "Studio",
+    "townhouse": "Townhouse"
+  },
+  "features": {
+    "parking": "Parking",
+    "pool": "Pool",
+    "garden": "Garden",
+    "balcony": "Balcony",
+    "gym": "Gym",
+    "elevator": "Elevator",
+    "furnished": "Furnished",
+    "pets": "Pets allowed",
+    "smartHome": "Smart home",
+    "fireplace": "Fireplace",
+    "rooftop": "Roof deck",
+    "solar": "Solar panels",
+    "storage": "Storage",
+    "security": "Security"
+  },
+  "sort": {
+    "newest": "Newest first",
+    "price-asc": "Price, low to high",
+    "price-desc": "Price, high to low",
+    "area-desc": "Largest first"
+  },
+  "home": {
+    "eyebrow": "Austin, Texas",
+    "title": "Find a place that fits the life you want",
+    "subtitle": "A small agency with a short list of homes we have walked through ourselves. No portals, no duplicate listings.",
+    "searchPlaceholder": "Neighborhood, street or keyword",
+    "searchButton": "Search homes",
+    "stats": {
+      "listings": "Listings on the market",
+      "neighborhoods": "Neighborhoods covered",
+      "years": "Years in Austin"
+    },
+    "featured": {
+      "eyebrow": "On the market",
+      "title": "This week's homes",
+      "subtitle": "Three we would happily live in ourselves.",
+      "action": "See all listings"
+    },
+    "neighborhoods": {
+      "eyebrow": "Where we work",
+      "title": "Pick a neighborhood and start there",
+      "subtitle": "We keep the list short on purpose. These are the areas we know street by street.",
+      "action": "Browse",
+      "count_one": "{{total}} listing",
+      "count_other": "{{total}} listings"
+    },
+    "process": {
+      "eyebrow": "How it works",
+      "title": "Three steps, no pressure",
+      "step1": {
+        "title": "Tell us what matters",
+        "body": "Budget, commute, schools, a room for the piano. We filter before you visit anything."
+      },
+      "step2": {
+        "title": "Walk the homes",
+        "body": "We go with you, and we point out the things a listing photo hides."
+      },
+      "step3": {
+        "title": "Close without surprises",
+        "body": "Inspection, paperwork and the numbers, explained before you sign."
+      }
+    },
+    "cta": {
+      "title": "Thinking of selling?",
+      "body": "We will put together a valuation and a plan for the first two weeks on the market.",
+      "button": "Talk to an agent"
+    }
+  },
+  "filters": {
+    "title": "Filters",
+    "keyword": "Keyword",
+    "keywordPlaceholder": "Street, neighborhood…",
+    "type": "Property type",
+    "price": "Price (USD)",
+    "min": "Min",
+    "max": "Max",
+    "area": "Area (m²)",
+    "rooms": "Rooms",
+    "anyRooms": "Any",
+    "onePlus": "1+",
+    "twoPlus": "2+",
+    "threePlus": "3+",
+    "fourPlus": "4+",
+    "allTypes": "All types",
+    "reset": "Reset filters",
+    "results": "{{total}} results"
+  },
+  "map": {
+    "caption": "Approximate locations",
+    "hint": "Tap a price to open the listing",
+    "grid": "Map",
+    "list": "List"
+  },
+  "property": {
+    "overview": "Overview",
+    "description": "About this home",
+    "features": "Features",
+    "location": "Location",
+    "listedOn": "Listed {{date}}",
+    "agent": "Your agent",
+    "contactAgent": "Ask about this home",
+    "similar": "Similar homes",
+    "back": "All listings",
+    "rooms": "Rooms",
+    "baths": "Bathrooms",
+    "area": "Area",
+    "year": "Year built",
+    "reference": "Reference {{id}}",
+    "notFound": {
+      "title": "That listing is no longer available",
+      "body": "It may have been sold or withdrawn. The rest of the listings are still here.",
+      "cta": "Browse listings"
+    },
+    "gallery": {
+      "previous": "Previous photo",
+      "next": "Next photo"
+    },
+    "referenceLabel": "Reference"
+  },
+  "favorites": {
+    "title": "Saved homes",
+    "subtitle": "Kept on this device while you compare.",
+    "empty": {
+      "title": "Nothing saved yet",
+      "body": "Tap the heart on any listing and it will wait for you here.",
+      "cta": "Browse listings"
+    },
+    "count": "{{total}} saved"
+  },
+  "about": {
+    "eyebrow": "About us",
+    "title": "A small agency that only lists homes it has walked through",
+    "lead": "Rooftop started in 2014 with three listings and a borrowed camera. We still photograph every home ourselves.",
+    "p1": "We cover a handful of Austin neighborhoods rather than the whole metro, because knowing a street properly takes years. If a home is not one we would recommend to a friend, it does not go on the site.",
+    "p2": "Most of our work is repeat clients and people they send our way. That is the only marketing we have ever been able to measure.",
+    "stats": {
+      "sold": "Homes sold since 2014",
+      "days": "Average days on market",
+      "agents": "Agents on the team"
+    },
+    "values": {
+      "title": "What you can expect",
+      "one": {
+        "title": "One agent, start to finish",
+        "body": "The person who shows you the house is the person who answers at closing."
+      },
+      "two": {
+        "title": "Numbers before opinions",
+        "body": "Comparable sales and repair estimates in writing, not a feeling about the market."
+      },
+      "three": {
+        "title": "We will talk you out of a bad home",
+        "body": "It costs us a commission and saves you a decade of regrets."
+      }
+    },
+    "cta": "Come by the office"
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Tell us what you are looking for",
+    "subtitle": "One of the three agents answers within a working day.",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "phone": "Phone (optional)",
+      "message": "What are you looking for?",
+      "messagePlaceholder": "Budget, area, timing, anything else that matters",
+      "send": "Send message",
+      "sending": "Sending",
+      "successTitle": "Message sent",
+      "successBody": "Thanks. We will get back to you within a working day.",
+      "another": "Send another message",
+      "nameRequired": "Please add your name",
+      "emailRequired": "Please add an email address",
+      "emailInvalid": "That email address does not look right",
+      "messageRequired": "Tell us a little about what you need"
+    },
+    "office": {
+      "title": "The office",
+      "address": "1104 South Congress Ave, Austin, TX 78704",
+      "hours": "Monday to Friday, 9am to 6pm. Saturday by appointment.",
+      "phone": "+1 (512) 555-0110",
+      "email": "hello@rooftop.example"
+    }
+  },
+  "footer": {
+    "blurb": "A three-agent agency covering a handful of Austin neighborhoods.",
+    "explore": "Explore",
+    "contact": "Contact",
+    "rights": "Rooftop Realty, {{year}}",
+    "demo": "Demo project. Listings, agents and contact details are fictional."
+  },
+  "notFound": {
+    "title": "This page moved, or never existed",
+    "body": "The link may be old. The listings are a good place to start again.",
+    "cta": "Back to home"
+  },
+  "properties": {
+    "empty": {
+      "title": "No homes match those filters",
+      "body": "Try widening the price or area range, or clear the filters and start again."
+    }
+  }
+}
